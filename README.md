@@ -85,6 +85,8 @@ It is deployed on the following chains:
 
 | Blockchain          | Contract Address                                                                                                                              |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| ADI                 | [0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3](https://explorer.adifoundation.ai/address/0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3)            |
+| ADI Testnet AB      | [0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3](https://explorer.ab.testnet.adifoundation.ai/address/0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3) |
 | Arbitrum One        | [0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3](https://arbiscan.io/address/0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3#code)                     |
 | Arbitrum Sepolia    | [0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3](https://sepolia.arbiscan.io/address/0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3#code)             |
 | Base                | [0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3](https://basescan.org/address/0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3#code)                    |
