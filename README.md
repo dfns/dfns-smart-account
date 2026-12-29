@@ -87,6 +87,8 @@ It is deployed on the following chains:
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
 | Arbitrum One        | [0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3](https://arbiscan.io/address/0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3#code)                     |
 | Arbitrum Sepolia    | [0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3](https://sepolia.arbiscan.io/address/0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3#code)             |
+| Arc                 | [0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3](https://explorer.arc.io/address/0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3)                      |
+| Arc Testnet         | [0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3](https://testnet.arcscan.app/address/0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3)                  |
 | Base                | [0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3](https://basescan.org/address/0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3#code)                    |
 | Base Sepolia        | [0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3](https://sepolia.basescan.org/address/0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3#code)            |
 | Berachain           | [0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3](https://berascan.com/address/0xa34E1E389097409aA65Ff374Af50B402E4A8F5C3#code)                    |
